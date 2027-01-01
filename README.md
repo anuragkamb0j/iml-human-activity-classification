@@ -4,11 +4,11 @@ Individual project for the CSL2010 Introduction to Machine Learning course (IIT 
 
 ## Data
 
-The data belongs to a private course competition and is **not included** in this repository. It is not publicly available, so the notebooks can only be re-run by course participants who have the competition files (`train.csv`, `test.csv` and `sample_submission.csv`), placed in the folder the notebooks expect.
+The original data is the **MHEALTH dataset** (Banos, Garcia and Saez, 2014, UCI Machine Learning Repository, licensed CC BY 4.0): https://archive.ics.uci.edu/dataset/319/mhealth+dataset
 
-- 679 labelled training windows from 5 subjects
-- 403 unlabelled test windows from 3 different subjects
-- Each window: 250 time steps x 23 sensor channels (chest, left ankle, right lower arm), nominally 50 Hz
+The course data is derived from it. The course version uses 5 subjects for training and 3 different subjects for testing, 12 activities, and the same 23 sensor channels (chest, left ankle, right lower arm). The training file also has missing values and formatting problems, which is why Step 1 of the notebooks exists. Check the exact steps used to build the course version with the instructor, because the README does not record them.
+
+The course data is **not included** in this repository. It belongs to a private course competition. To re-run the notebooks, you need the competition files (`train.csv`, `test.csv` and `sample_submission.csv`) placed in the folder the notebooks expect.
 
 ## Approach
 
