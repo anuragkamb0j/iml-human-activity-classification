@@ -4,7 +4,7 @@ Individual project for the CSL2010 Introduction to Machine Learning course (IIT 
 
 ## Data
 
-The data belongs to the course competition and is **not included** in this repository. Download it from the Kaggle competition page and place `train.csv`, `test.csv` and `sample_submission.csv` in the folder the notebooks expect.
+The data belongs to a private course competition and is **not included** in this repository. It is not publicly available, so the notebooks can only be re-run by course participants who have the competition files (`train.csv`, `test.csv` and `sample_submission.csv`), placed in the folder the notebooks expect.
 
 - 679 labelled training windows from 5 subjects
 - 403 unlabelled test windows from 3 different subjects
